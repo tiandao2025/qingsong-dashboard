@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T13:11:38.126Z",
+  "updated_at": "2026-12-10T04:23:01.623Z",
   "youtube": {
     "authorized": false,
     "error": "YT Token 刷新失败: Bad Request"
@@ -15,7 +15,7 @@
       "sign": "",
       "followers": 50,
       "following": 0,
-      "videoCount": 66,
+      "videoCount": 67,
       "viewCount": 0,
       "likeCount": 0
     }
