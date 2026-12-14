@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T23:58:34.820Z",
+  "updated_at": "2026-12-14T13:23:29.945Z",
   "youtube": {
     "authorized": false,
     "error": "YT Token 刷新失败: Bad Request"
@@ -13,9 +13,9 @@
       "name": "青松设计师",
       "face": "https://i1.hdslb.com/bfs/face/3137cc80075c3ab29c1cf73966ee9e24c3f18731.jpg",
       "sign": "",
-      "followers": 50,
+      "followers": 52,
       "following": 0,
-      "videoCount": 70,
+      "videoCount": 86,
       "viewCount": 0,
       "likeCount": 0
     }
