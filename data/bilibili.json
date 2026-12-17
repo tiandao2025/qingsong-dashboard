@@ -4,19 +4,28 @@
     "name": "青松设计师",
     "face": "https://i1.hdslb.com/bfs/face/3137cc80075c3ab29c1cf73966ee9e24c3f18731.jpg",
     "sign": "",
-    "followers": 64,
+    "followers": 66,
     "following": 0,
-    "videoCount": 80,
+    "videoCount": 81,
     "viewCount": 0,
     "likeCount": 0
   },
   "videos": [
     {
+      "id": "BV1mLmRzqEca",
+      "title": "手阳明大肠经循行 · 20穴全标",
+      "publishedAt": "2026-12-17T04:41:33.000Z",
+      "thumb": "https://i2.hdslb.com/bfs/archive/b2f18019c8b0c07966c86eaf7d86a0b3d1ddc01a.jpg",
+      "views": 12,
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "id": "BV1jxmUziEHP",
       "title": "《伤寒论》第八集《白虎加人参汤》",
       "publishedAt": "2026-12-16T09:38:02.000Z",
       "thumb": "https://i2.hdslb.com/bfs/archive/3cd9895e113298fb6aa130a4bc395ea599695c53.jpg",
-      "views": 51,
+      "views": 118,
       "likes": 0,
       "comments": 0
     },
@@ -25,7 +34,7 @@
       "title": "手太阴肺经循行 · 11穴全标",
       "publishedAt": "2026-12-16T02:12:35.000Z",
       "thumb": "https://i1.hdslb.com/bfs/archive/0baae00bcdfbef9e39b1949881ab6dda7a7d7dcf.jpg",
-      "views": 157,
+      "views": 164,
       "likes": 0,
       "comments": 0
     },
@@ -34,7 +43,7 @@
       "title": "《伤寒论》第七集《桂枝二麻黄一汤》",
       "publishedAt": "2026-12-16T01:46:42.000Z",
       "thumb": "https://i1.hdslb.com/bfs/archive/43c77a37d0e07110dba4781f35fe58010fbef392.jpg",
-      "views": 79,
+      "views": 83,
       "likes": 0,
       "comments": 0
     },
@@ -43,7 +52,7 @@
       "title": "手厥阴心包经循行 · 9穴全标",
       "publishedAt": "2026-12-15T17:08:02.000Z",
       "thumb": "https://i0.hdslb.com/bfs/archive/565d66ee2d9990a1beb2196705a42f5a0cf31640.jpg",
-      "views": 64,
+      "views": 68,
       "likes": 0,
       "comments": 0
     },
@@ -52,7 +61,7 @@
       "title": "《伤寒论》第6集《桂枝麻黄各半汤》",
       "publishedAt": "2026-12-15T15:18:08.000Z",
       "thumb": "https://i0.hdslb.com/bfs/archive/f60d42e0056670a30c816e9f7e219058b2278b60.jpg",
-      "views": 29,
+      "views": 30,
       "likes": 0,
       "comments": 0
     },
@@ -61,7 +70,7 @@
       "title": "《伤寒论》第5集《桂枝去芍药加附子汤》",
       "publishedAt": "2026-12-15T15:16:58.000Z",
       "thumb": "https://i2.hdslb.com/bfs/archive/27e7fd13e7650d7772c4e0d01186e6b2cd600e50.jpg",
-      "views": 143,
+      "views": 145,
       "likes": 0,
       "comments": 0
     },
@@ -70,7 +79,7 @@
       "title": "《伤寒论》第四集《桂枝去芍药汤》",
       "publishedAt": "2026-12-14T02:16:17.000Z",
       "thumb": "https://i0.hdslb.com/bfs/archive/ffb840b844725ed40bc393672463ab019978896f.jpg",
-      "views": 81,
+      "views": 84,
       "likes": 0,
       "comments": 0
     },
@@ -79,7 +88,7 @@
       "title": "《伤寒论》第三集《桂枝加附子汤》",
       "publishedAt": "2026-12-14T02:16:06.000Z",
       "thumb": "https://i0.hdslb.com/bfs/archive/a26b51df6aff8be5b2843a9706ed41e69b24c900.jpg",
-      "views": 24,
+      "views": 25,
       "likes": 0,
       "comments": 0
     },
@@ -88,7 +97,7 @@
       "title": "《伤寒论》第二集《桂枝加葛根汤》",
       "publishedAt": "2026-12-14T02:16:06.000Z",
       "thumb": "https://i1.hdslb.com/bfs/archive/e46b049c703f28bc020d122cdb98127824ae288e.jpg",
-      "views": 41,
+      "views": 43,
       "likes": 0,
       "comments": 0
     },
@@ -97,7 +106,7 @@
       "title": "《伤寒论》第一集《桂枝汤》",
       "publishedAt": "2026-12-14T02:15:35.000Z",
       "thumb": "https://i1.hdslb.com/bfs/archive/89d3136da74c1ee340d115b5c5e87ca94e46b466.jpg",
-      "views": 92,
+      "views": 94,
       "likes": 0,
       "comments": 0
     },
@@ -115,7 +124,7 @@
       "title": "足掌反射区图｜脚趾是头、足弓是腹、心脾左脚肝胆右脚",
       "publishedAt": "2026-12-11T06:10:01.000Z",
       "thumb": "https://i1.hdslb.com/bfs/archive/9f5da61435afe834fd1fa6e859f6e51fe3ef4fb6.jpg",
-      "views": 200,
+      "views": 206,
       "likes": 0,
       "comments": 0
     },
@@ -160,7 +169,7 @@
       "title": "还在花钱找设计师？Lovart中国区开放了，一句话生成整套品牌设计",
       "publishedAt": "2026-11-04T19:25:19.000Z",
       "thumb": "https://i0.hdslb.com/bfs/archive/85250de2cc62e831ca8d9bb799da98618e329e51.jpg",
-      "views": 244,
+      "views": 246,
       "likes": 0,
       "comments": 2
     },
@@ -181,15 +190,6 @@
       "views": 120,
       "likes": 0,
       "comments": 0
-    },
-    {
-      "id": "BV12rpJ6xEVy",
-      "title": "提高设计师做预算效率的神器",
-      "publishedAt": "2026-10-11T16:25:24.000Z",
-      "thumb": "https://i2.hdslb.com/bfs/archive/4e991d20bab2bf4892cbe4dc629d14838713cdc2.jpg",
-      "views": 137,
-      "likes": 0,
-      "comments": 1
     }
   ]
 }
