@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T06:51:14.303Z",
+  "updated_at": "2026-12-23T14:37:45.184Z",
   "youtube": {
     "authorized": false,
     "error": "YT Token 刷新失败: Bad Request"
@@ -7,17 +7,7 @@
   "bilibili": {
     "mode": "公开数据（线上定时同步）",
     "configured": true,
-    "authorized": true,
-    "channel": {
-      "mid": 3493270613133655,
-      "name": "青松468999",
-      "face": "https://i1.hdslb.com/bfs/face/252939262cc760fdb68aa1dcd73b76c7c8efc838.jpg",
-      "sign": "",
-      "followers": 113,
-      "following": 1,
-      "videoCount": 105,
-      "viewCount": 0,
-      "likeCount": 0
-    }
+    "authorized": false,
+    "error": "获取wbi密钥失败: 账号未登录"
   }
 }
