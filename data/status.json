@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T00:40:04.591Z",
+  "updated_at": "2026-12-23T06:51:14.303Z",
   "youtube": {
     "authorized": false,
     "error": "YT Token 刷新失败: Bad Request"
@@ -13,9 +13,9 @@
       "name": "青松468999",
       "face": "https://i1.hdslb.com/bfs/face/252939262cc760fdb68aa1dcd73b76c7c8efc838.jpg",
       "sign": "",
-      "followers": 111,
+      "followers": 113,
       "following": 1,
-      "videoCount": 104,
+      "videoCount": 105,
       "viewCount": 0,
       "likeCount": 0
     }
